@@ -1,0 +1,14 @@
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\bin\Debug\net8.0\Action y Func.exe
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\bin\Debug\net8.0\Action y Func.deps.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\bin\Debug\net8.0\Action y Func.runtimeconfig.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\bin\Debug\net8.0\Action y Func.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\bin\Debug\net8.0\Action y Func.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.AssemblyInfoInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.AssemblyInfo.cs
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.csproj.CoreCompileInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\refint\Action y Func.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\Action y Func.genruntimeconfig.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Action y Func\obj\Debug\net8.0\ref\Action y Func.dll

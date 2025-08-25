@@ -1,0 +1,14 @@
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\bin\Debug\net8.0\Delegados C#.exe
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\bin\Debug\net8.0\Delegados C#.deps.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\bin\Debug\net8.0\Delegados C#.runtimeconfig.json
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\bin\Debug\net8.0\Delegados C#.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\bin\Debug\net8.0\Delegados C#.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.AssemblyInfoInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.AssemblyInfo.cs
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.csproj.CoreCompileInputs.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\refint\Delegados C#.dll
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.pdb
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\Delegados C#.genruntimeconfig.cache
+C:\Users\ander\OneDrive\Escritorio\Ciclo IV\Programacion_III\Delegados\Delegados C#\Delegados C#\obj\Debug\net8.0\ref\Delegados C#.dll

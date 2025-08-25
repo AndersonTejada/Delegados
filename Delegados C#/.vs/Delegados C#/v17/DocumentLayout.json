@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Delegados\\Delegados C#\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3C727C2-002F-48E4-951F-261D0DA42457}|Delegados C#\\Delegados C#.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\delegados\\delegados c#\\delegados c#\\delegado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3C727C2-002F-48E4-951F-261D0DA42457}|Delegados C#\\Delegados C#.csproj|solutionrelative:delegados c#\\delegado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B354F2A-5DB4-46D9-9C41-057B562CE0F5}|Action y Func\\Action y Func.csproj|c:\\users\\ander\\onedrive\\escritorio\\ciclo iv\\programacion_iii\\delegados\\delegados c#\\action y func\\action y func.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B354F2A-5DB4-46D9-9C41-057B562CE0F5}|Action y Func\\Action y Func.csproj|solutionrelative:action y func\\action y func.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Action y Func.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Delegados\\Delegados C#\\Action y Func\\Action y Func.cs",
+              "RelativeDocumentMoniker": "Action y Func\\Action y Func.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Delegados\\Delegados C#\\Action y Func\\Action y Func.cs",
+              "RelativeToolTip": "Action y Func\\Action y Func.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAuwDIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:06:39.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delegado.cs",
+              "DocumentMoniker": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Delegados\\Delegados C#\\Delegados C#\\Delegado.cs",
+              "RelativeDocumentMoniker": "Delegados C#\\Delegado.cs",
+              "ToolTip": "C:\\Users\\ander\\OneDrive\\Escritorio\\Ciclo IV\\Programacion_III\\Delegados\\Delegados C#\\Delegados C#\\Delegado.cs",
+              "RelativeToolTip": "Delegados C#\\Delegado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T03:04:40.189Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
